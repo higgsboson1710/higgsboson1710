@@ -19,21 +19,20 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=higgsboson1710&show_icons=true&include_all_commits=true&count_private=true&bg_color=fdfcf7&title_color=1f2f6b&text_color=26408b&icon_color=c2410c&border_color=d9dee6&border_radius=4" height="170" alt="Abhinav’s GitHub stats" />
+  <img src="assets/live-stats.svg" width="100%" alt="GitHub activity, refreshed daily" />
+</p>
+
+<p align="center">
+  <img src="assets/live-calendar.svg" width="100%" alt="Contribution graph for the last 12 months, refreshed daily" />
+</p>
+
+<p align="center">
+  <img src="assets/live-langs.svg" width="100%" alt="Top languages by bytes, refreshed daily" />
+</p>
+
+<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=higgsboson1710&background=fdfcf7&border=d9dee6&stroke=d9dee6&ring=c2410c&fire=c2410c&currStreakNum=1f2f6b&sideNums=1f2f6b&currStreakLabel=c2410c&sideLabels=26408b&dates=6a7896&border_radius=4" height="170" alt="Abhinav’s contribution streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=higgsboson1710&layout=compact&langs_count=8&bg_color=fdfcf7&title_color=1f2f6b&text_color=26408b&border_color=d9dee6&border_radius=4" height="170" alt="Most used languages" />
   <img src="https://leetcard.jacoblin.cool/higgsboson1710?theme=light&font=Caveat&border=1&radius=4" height="170" alt="Abhinav’s LeetCode stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=higgsboson1710&custom_title=contribution%20graph&bg_color=fdfcf7&color=26408b&title_color=1f2f6b&line=c2410c&point=1f2f6b&area=true&area_color=f2a7a0&hide_border=false&border_color=d9dee6&radius=4" width="100%" alt="Abhinav’s contribution graph" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=higgsboson1710&theme=flat&no-bg=true&no-frame=true&margin-w=8&row=1&column=7" alt="GitHub trophies" />
 </p>
 
 <p align="center">
