@@ -1,33 +1,48 @@
-<img src="assets/particle-tracks.svg" width="100%" alt="Abhinav Singh Yadav · Computer Science at BIT Mesra · @higgsboson1710" />
-
-## How I think
-
-I keep thinking about a contest after the clock stops. I go back to the idea I was sure would work and try to find the smallest input that breaks it. Sometimes it takes a surprisingly small array to change my mind.
-
-I study computer science at BIT Mesra. I’m drawn to physics and astronomy for much the same reason I enjoy debugging. There’s a gap between what I expect to see and what actually shows up. In code I can do something about that gap. I can print the intermediate value, change one input, and run it again.
-
-These days I’m building APIs with FastAPI and Flask, working through classical ML and deep learning, and fitting in rounds on CodeChef, LeetCode, and Codeforces.
-
-[Portfolio](https://portfolio-nine-silk-22.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abhinav-singh-yadav-7a6424344/) · [LeetCode](https://leetcode.com/u/higgsboson1710/) · [Codeforces](https://codeforces.com/profile/higgsboson1710)
-
-## At my desk
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=45F3FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Machine+Learning+%2B+Backend+Developer;Competitive+Programmer)](https://git.io/typing-svg)
-
-![Python](https://img.shields.io/badge/Python-0B0C10?style=flat-square&logo=python&logoColor=45f3ff)
-![C](https://img.shields.io/badge/C-0B0C10?style=flat-square&logo=c&logoColor=45f3ff)
-![FastAPI](https://img.shields.io/badge/FastAPI-0B0C10?style=flat-square&logo=fastapi&logoColor=45f3ff)
-![Flask](https://img.shields.io/badge/Flask-0B0C10?style=flat-square&logo=flask&logoColor=45f3ff)
-![Redis](https://img.shields.io/badge/Redis-0B0C10?style=flat-square&logo=redis&logoColor=45f3ff)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0B0C10?style=flat-square&logo=tensorflow&logoColor=45f3ff)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-0B0C10?style=flat-square&logo=scikit-learn&logoColor=45f3ff)
-![Docker](https://img.shields.io/badge/Docker-0B0C10?style=flat-square&logo=docker&logoColor=45f3ff)
-![Linux](https://img.shields.io/badge/Linux-0B0C10?style=flat-square&logo=linux&logoColor=45f3ff)
-![Git](https://img.shields.io/badge/Git-0B0C10?style=flat-square&logo=git&logoColor=45f3ff)
-
-## GitHub stats
+<p align="center">
+  <img src="assets/notebook-header.svg" width="100%" alt="Abhinav Singh Yadav, @higgsboson1710, computer science at BIT Mesra" />
+</p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=higgsboson1710&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="Abhinav’s GitHub statistics" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=higgsboson1710&theme=tokyonight&hide_border=true" width="48%" alt="Abhinav’s GitHub contribution streak" />
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=30&duration=3200&pause=900&color=26408B&center=true&vCenter=true&width=640&height=48&lines=machine+learning+%2B+backend+developer;competitive+programmer;wiring+agents+with+LangGraph+%2B+MCP" alt="machine learning + backend developer · competitive programmer · wiring agents with LangGraph + MCP" /></a>
+</p>
+
+<p align="center">
+  <img src="assets/notebook-tracks.svg" width="100%" alt="Fig. 1: one collision, four tracks: backend, machine learning, agents, contests" />
+</p>
+
+<p align="center">
+  <img src="assets/notebook-notes.svg" width="100%" alt="Today’s log and kit: Python, C, JavaScript, FastAPI, Flask, Redis, TensorFlow, scikit-learn, LangChain, LangGraph, MCP, Docker, Linux, Git" />
+</p>
+
+<p align="center">
+  <img src="assets/notebook-measurements.svg" width="100%" alt="Measurements, live" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=higgsboson1710&show_icons=true&include_all_commits=true&count_private=true&bg_color=fdfcf7&title_color=1f2f6b&text_color=26408b&icon_color=c2410c&border_color=d9dee6&border_radius=4" height="170" alt="Abhinav’s GitHub stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=higgsboson1710&background=fdfcf7&border=d9dee6&stroke=d9dee6&ring=c2410c&fire=c2410c&currStreakNum=1f2f6b&sideNums=1f2f6b&currStreakLabel=c2410c&sideLabels=26408b&dates=6a7896&border_radius=4" height="170" alt="Abhinav’s contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=higgsboson1710&layout=compact&langs_count=8&bg_color=fdfcf7&title_color=1f2f6b&text_color=26408b&border_color=d9dee6&border_radius=4" height="170" alt="Most used languages" />
+  <img src="https://leetcard.jacoblin.cool/higgsboson1710?theme=light&font=Caveat&border=1&radius=4" height="170" alt="Abhinav’s LeetCode stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=higgsboson1710&custom_title=contribution%20graph&bg_color=fdfcf7&color=26408b&title_color=1f2f6b&line=c2410c&point=1f2f6b&area=true&area_color=f2a7a0&hide_border=false&border_color=d9dee6&radius=4" width="100%" alt="Abhinav’s contribution graph" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=higgsboson1710&theme=flat&no-bg=true&no-frame=true&margin-w=8&row=1&column=7" alt="GitHub trophies" />
+</p>
+
+<p align="center">
+  <img src="assets/notebook-footer.svg" width="100%" alt="expected minus observed equals next thing to learn" />
+</p>
+
+<p align="center">
+  <a href="https://portfolio-nine-silk-22.vercel.app/">portfolio</a> ·
+  <a href="https://www.linkedin.com/in/abhinav-singh-yadav-7a6424344/">linkedin</a> ·
+  <a href="https://leetcode.com/u/higgsboson1710/">leetcode</a> ·
+  <a href="https://codeforces.com/profile/higgsboson1710">codeforces</a>
 </p>
