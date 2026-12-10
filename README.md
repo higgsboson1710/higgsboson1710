@@ -3,7 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=30&duration=3200&pause=900&color=26408B&center=true&vCenter=true&width=640&height=48&lines=machine+learning+%2B+backend+developer;competitive+programmer;wiring+agents+with+LangGraph+%2B+MCP" alt="machine learning + backend developer · competitive programmer · wiring agents with LangGraph + MCP" /></a>
+  <a href="https://git.io/typing-svg">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=30&duration=3200&pause=900&color=F2C9A0&center=true&vCenter=true&width=640&height=48&lines=machine+learning+%2B+backend+developer;competitive+programmer;wiring+agents+with+LangGraph+%2B+MCP" />
+      <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=30&duration=3200&pause=900&color=26408B&center=true&vCenter=true&width=640&height=48&lines=machine+learning+%2B+backend+developer;competitive+programmer;wiring+agents+with+LangGraph+%2B+MCP" alt="machine learning + backend developer · competitive programmer · wiring agents with LangGraph + MCP" />
+    </picture>
+  </a>
 </p>
 
 <p align="center">
